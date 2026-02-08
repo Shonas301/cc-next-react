@@ -1,0 +1,31 @@
+# dependencies
+node_modules
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+.vercel
+
+# testing
+/coverage/
+/playwright-report/
+/test-results/
+
+# env
+.env
+.env*.local
+
+# editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.sw?
+
+# misc
+*.log
+npm-debug.log*
+pnpm-debug.log*
+*.tsbuildinfo
+progress.md

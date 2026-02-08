@@ -1,0 +1,26 @@
+{
+    "project_name": "My Next App",
+    "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '-').replace('.', '') }}",
+    "description": "A Next.js 15 application",
+    "author_name": "Your Name",
+    "author_email": "you@example.com",
+    "version": "0.1.0",
+    "include_supabase": ["yes", "no"],
+    "include_auth": ["yes", "no"],
+    "include_docker": ["no", "yes"],
+    "include_ci": ["yes", "no"],
+    "include_e2e": ["yes", "no"],
+    "init_git": ["yes", "no"],
+    "auto_install": ["yes", "no"],
+    "_copy_without_render": [
+        "*.png",
+        "*.ico",
+        "*.svg",
+        "*.jpg",
+        "*.jpeg",
+        "*.webp",
+        "*.woff",
+        "*.woff2",
+        ".github/workflows/*.yml"
+    ]
+}
